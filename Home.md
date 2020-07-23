@@ -1,6 +1,6 @@
 # Half-Life Resized Maps Documentation
 
-For individual map compile settings, *visgroup* descriptions and light.rad files, please refer to `mapname_compile_settings`, `mapname_visgroups` and `lights_chaptername` listed on the sidebar.
+For individual map compile settings and *visgroup* descriptions, please refer to `mapname_compile_settings` and `mapname_visgroups` listed on the sidebar.
 
 
 1. Requirements
