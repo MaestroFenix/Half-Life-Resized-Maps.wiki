@@ -61,19 +61,19 @@
 * [hls11cmrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls11cmrl_compile_settings)
 * [hls11cmrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls11cmrl_visgroups)
 
-## Forget About Freeman + Lambda Core ( first 1/3 )
+## Forget About Freeman + Lambda Core (first 1/3)
 * [hls12amrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls12amrl_compile_settings)
 * [hls12amrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls12amrl_visgroups)
 
-## Lambda Core ( last 2/3 )
+## Lambda Core (last 2/3)
 * [hls13amrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls13amrl_compile_settings)
 * [hls13amrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls13amrl_visgroups)
 
-## Xen + Gonarch's Lair + Interloper ( first half )
+## Xen + Gonarch's Lair + Interloper (first half)
 * [hls14amrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls14amrl_compile_settings)
 * [hls14amrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls14amrl_visgroups)
 
-## Interloper ( second half )
+## Interloper (second half)
 * [hls14bmrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls14bmrl_compile_settings)
 * [hls14bmrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls14bmrl_visgroups)
 
