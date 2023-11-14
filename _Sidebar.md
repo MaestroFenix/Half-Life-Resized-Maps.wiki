@@ -5,7 +5,7 @@
 * [hlsu_hc_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hlsu_hc_compile_settings)
 * [hlsu_hc_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hlsu_hc_visgroups)
 
-## Welcome To Black Mesa
+## Black Mesa Inbound
 * [hls00amrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls00amrl_compile_settings)
 * [hls00amrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls00amrl_visgroups)
 
@@ -21,7 +21,7 @@
 * [hls03amrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls03amrl_compile_settings)
 * [hls03amrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls03amrl_visgroups)
 
-## We Got Hostiles
+## We've Got Hostiles
 * [hls04amrl_compile_settings](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls04amrl_compile_settings)
 * [hls04amrl_visgroups](https://github.com/MaestroFenix/Half-Life-Resized-Maps/wiki/hls04amrl_visgroups)
 
